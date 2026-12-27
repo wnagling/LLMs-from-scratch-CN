@@ -1,5 +1,18 @@
 # 第四章：从零实现 GPT 模型以生成文本
 
+## 推理与模型架构扩展
+
+本分支新增中文讲解与练习，英文原文和示例代码保留在同一目录。首次学习请先完成本章主体，再从 KV Cache 开始。
+
+- [KV Cache 键值缓存](03_kv-cache/README.zh-CN.md)
+- [GQA 分组查询注意力](04_gqa/README.zh-CN.md)
+- [MLA 多头潜在注意力](05_mla/README.zh-CN.md)
+- [SWA 滑动窗口注意力](06_swa/README.zh-CN.md)
+- [MoE 混合专家](07_moe/README.zh-CN.md)
+- [Gated DeltaNet 门控增量网络](08_deltanet/README.zh-CN.md)
+- [DSA 稀疏注意力](09_dsa/README.zh-CN.md)
+- [KV Sharing 跨层共享](10_kv-sharing/README.zh-CN.md)
+
 &nbsp;
 ## 章节主要代码
 

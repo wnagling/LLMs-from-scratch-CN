@@ -1,5 +1,10 @@
 # 第二章：处理文本数据
 
+## 本分支新增扩展导读
+
+- [保留空白的分词器](06_bonus_simple-tokenizer-v3/README.zh-CN.md)
+- [用 unfold 构造滑动窗口](07_bonus_efficient-data-loader/README.zh-CN.md)
+
 &nbsp;
 ## 章节主要代码
 

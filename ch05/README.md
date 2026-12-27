@@ -1,5 +1,18 @@
 # 第五章：在无标签数据上进行预训练
 
+## 本分支新增扩展导读
+
+- [拆解训练吞吐量](10_llm-training-speed/README.zh-CN.md)
+- [从普通 Qwen3 到缓存与专家模型](11_qwen3/README.zh-CN.md)
+- [Gemma 3 的窗口与全局注意力](12_gemma3/README.zh-CN.md)
+- [OLMo 3 的逐层对照](13_olmo3/README.zh-CN.md)
+- [用两种模型重做第 5 章](14_ch05_with_other_llms/README.zh-CN.md)
+- [Tiny Aya 的输入与缓存](15_tiny-aya/README.zh-CN.md)
+- [Qwen3.5 的两种状态](16_qwen3.5/README.zh-CN.md)
+- [Gemma 4 的缓存共享](17_gemma4/README.zh-CN.md)
+- [用 Muon 和 AdamW 分组更新](18_muon/README.zh-CN.md)
+- [相同种子为什么采出不同 token](19_cpu_mps_differences/README.zh-CN.md)
+
 &nbsp;
 ## 章节主要代码
 

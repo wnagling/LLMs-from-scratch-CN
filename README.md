@@ -2,6 +2,8 @@
 <p align="center">
 <h1 align="center"> <img src="./imgs/icon/ai.png" width="30" />《从零构建大模型》</h1>
 </p>
+
+**AI Infra 学习分支**　[学习路线](LEARNING_PATH.md) · [第 4 章扩展](ch04/README.md#推理与模型架构扩展) · [实验记录](PROGRESS.md) · [中英文差异](TRANSLATION_STATUS.md)
 <p align="center">
     <a href="https://img.shields.io/badge/version-v0.1.0-blue">
       <img alt="version" src="https://img.shields.io/badge/version-v0.1.0-blue?color=FF8000?color=009922" />
